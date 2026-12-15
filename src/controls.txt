@@ -1,0 +1,9 @@
+# команда=клавиша
+move_up=w
+move_down=s
+move_left=a
+move_right=d
+use_ability=f
+end_turn=e
+switch_view=v
+quit=q
