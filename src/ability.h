@@ -23,5 +23,5 @@ public:
     virtual std::string GetUpgradeDescription() const = 0;
     virtual bool CanUpgrade() const = 0;
     virtual void Upgrade() = 0;
-    virtual std::unique_ptr<Ability> Clone() const = 0;
+    virtual std::unique_ptr<Ability> Clone() const = 0; 
 };
